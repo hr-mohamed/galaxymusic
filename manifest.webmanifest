@@ -1,0 +1,65 @@
+{
+  "name": "Galaxy web player — Music, Radio & Clips",
+  "short_name": "Galaxy",
+  "description": "Galaxy — a deep-space glass music player with word-by-word lyrics, Magic Play, podcasts, radio and video clips.",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "fullscreen",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#06060b",
+  "theme_color": "#06060b",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "music",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icons/galaxy-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/galaxy-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/galaxy-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Listen now",
+      "url": "./index.html#home",
+      "icons": [
+        {
+          "src": "icons/galaxy-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "url": "./index.html#search",
+      "icons": [
+        {
+          "src": "icons/galaxy-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
